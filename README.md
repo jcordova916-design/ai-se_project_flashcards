@@ -7,3 +7,7 @@ each of which can be viewed in a carousel.
 ##Features
 
 ##Technologies used
+
+##Deplayed Site
+
+Check out [this site](https://jcordova916-design.github.io/ai-se_project_flashcards/) on GitHub Pages.
